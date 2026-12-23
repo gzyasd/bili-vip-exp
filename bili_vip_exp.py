@@ -1,4 +1,6 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 gzyasd
+# SPDX-License-Identifier: MIT
 """
 B站大会员「每日看视频1分钟领10经验」自动领取脚本（GitHub Actions / 阿里云FC 通用版）
 
